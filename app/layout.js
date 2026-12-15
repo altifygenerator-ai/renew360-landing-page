@@ -4,10 +4,10 @@ import { Analytics } from '@vercel/analytics/next';
 const siteUrl = 'https://www.renew360cleaning.com';
 
 const title =
-  'Renew 360 Cleaning Company LLC | Residential, Commercial & Construction Cleaning';
+  'House & Office Cleaning in Hot Springs, AR | Renew 360';
 
 const description =
-  'Renew 360 Cleaning Company LLC provides residential, office, commercial and construction cleaning, including deep cleaning, move-in and move-out cleaning, cleanouts and haul-off preparation. Request a free estimate from Rebecca Turner.';
+  'Get a free estimate from Renew 360 for home, office or construction cleaning in Hot Springs, Arkansas. Ask about deep cleans, move-outs and cleanouts.';
 
 /** @type {import('next').Metadata} */
 export const metadata = {
